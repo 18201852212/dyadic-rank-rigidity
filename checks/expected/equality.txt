@@ -1,0 +1,21 @@
+b=1 q=3 t=2 scanned=233 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=1 q=3 t=3 scanned=12949 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=1 q=3 t=4 scanned=449793 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=1 q=3 t=5 scanned=3089251 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=1 q=3 t=6 scanned=4826809 pass_mod_M=5760 shared_ok=0 distinct_ok=23040
+b=2 q=5 t=2 scanned=233 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=5 t=3 scanned=12949 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=5 t=4 scanned=449793 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=5 t=5 scanned=3089251 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=5 t=6 scanned=4826809 pass_mod_M=5760 shared_ok=0 distinct_ok=23040
+b=2 q=6 t=2 scanned=233 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=6 t=3 scanned=12949 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=6 t=4 scanned=449793 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=6 t=5 scanned=3089251 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=6 t=6 scanned=4826809 pass_mod_M=5760 shared_ok=0 distinct_ok=23040
+b=2 q=7 t=2 scanned=233 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=7 t=3 scanned=12949 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=7 t=4 scanned=449793 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=7 t=5 scanned=3089251 pass_mod_M=0 shared_ok=0 distinct_ok=0
+b=2 q=7 t=6 scanned=4826809 pass_mod_M=0 shared_ok=0 distinct_ok=0
+ALL PASS

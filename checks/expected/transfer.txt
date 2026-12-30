@@ -1,0 +1,14 @@
+exhaustive 1 3 cost<=3 successes 192
+exhaustive 1 3 cost<=3 successes 192
+exhaustive 1 4 cost<=3 successes 0
+exhaustive 1 4 cost<=3 successes 128
+exhaustive 2 5 cost<=3 successes 192
+exhaustive 2 5 cost<=3 successes 192
+exhaustive 2 6 cost<=3 successes 192
+exhaustive 2 6 cost<=3 successes 144
+exhaustive 2 7 cost<=3 successes 0
+exhaustive 2 7 cost<=3 successes 16
+exhaustive 2 7 cost<=3 successes 16
+exhaustive checks 54923 independent integer SNF 2475
+k=2,3 chain checks: exact integer SNF 768
+generic rank-one exact integer SNF checks 3168

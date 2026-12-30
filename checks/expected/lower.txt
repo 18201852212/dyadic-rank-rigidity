@@ -1,0 +1,15 @@
+n=2 b=1 q=3 all_candidates=137 max_coranks_by_cost_0_to_5=0,0,0,0,1,1, PASS
+n=2 b=2 q=5 all_candidates=137 max_coranks_by_cost_0_to_5=0,0,0,0,0,0, PASS
+n=3 b=1 q=3 all_candidates=7189 max_coranks_by_cost_0_to_5=0,0,0,0,1,1, PASS
+n=3 b=2 q=5 all_candidates=7189 max_coranks_by_cost_0_to_5=0,0,0,0,0,0, PASS
+n=4 b=1 q=3 all_candidates=174881 max_coranks_by_cost_0_to_5=0,0,0,1,1,1, PASS
+n=4 b=2 q=5 all_candidates=174881 max_coranks_by_cost_0_to_5=0,0,0,1,1,1, PASS
+n=5 b=1 q=3 all_candidates=1924661 max_coranks_by_cost_0_to_5=0,0,0,1,1,1, PASS
+n=5 b=2 q=5 all_candidates=1924661 max_coranks_by_cost_0_to_5=0,0,0,1,1,1, PASS
+witness n=4 b=1 q=3 k=1 cost=3 PASS
+witness n=8 b=1 q=3 k=2 cost=6 PASS
+witness n=12 b=1 q=3 k=3 cost=9 PASS
+witness n=9 b=4 q=10 k=2 cost=6 PASS
+witness n=9 b=4 q=9 k=2 cost=6 PASS
+witness n=9 b=4 q=12 k=2 cost=6 PASS
+ALL PASS

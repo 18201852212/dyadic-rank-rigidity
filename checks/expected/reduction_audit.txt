@@ -1,0 +1,14 @@
+same support, aggregate, cost: [-2, -2, -2, -2, 2, 2] rho 7
+same support, aggregate, cost: [-4, -2, 1, 1, 1, -1] rho 6
+n 4 b 2 q 12 tested 192 feasible q / q+1 [1, 0]
+n 4 b 3 q 17 tested 192 feasible q / q+1 [1, 0]
+n 4 b 4 q 22 tested 192 feasible q / q+1 [1, 0]
+n 4 b 5 q 27 tested 192 feasible q / q+1 [1, 0]
+n 4 b 6 q 32 tested 192 feasible q / q+1 [1, 0]
+n 5 b 2 q 10 tested 960 feasible q / q+1 [8, 0]
+n 5 b 3 q 14 tested 960 feasible q / q+1 [8, 0]
+n 5 b 4 q 18 tested 960 feasible q / q+1 [8, 0]
+n 5 b 5 q 22 tested 960 feasible q / q+1 [8, 0]
+n 5 b 6 q 26 tested 960 feasible q / q+1 [8, 0]
+signed candidates 5760 precision checks 11520
+ALL PASS

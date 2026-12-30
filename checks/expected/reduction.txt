@@ -1,0 +1,5 @@
+general exact integer Smith checks 576
+weighted-path exact Schur and integer Smith checks 864 feasible 411
+first-order boundary checks 4
+physical cycle pattern integer Smith checks 1440
+equal-cost/equal-aggregate obstruction verified

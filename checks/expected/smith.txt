@@ -1,0 +1,3 @@
+identity terminal tests: 512
+cycle upper bounds: 84
+ALL PASS

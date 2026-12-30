@@ -1,0 +1,9 @@
+two-edge block tests: 12
+b = 2 feasible signed paths at q=4b,4b+1: 24 0
+b = 3 feasible signed paths at q=4b,4b+1: 24 0
+b = 4 feasible signed paths at q=4b,4b+1: 24 0
+b = 5 feasible signed paths at q=4b,4b+1: 24 0
+signed paths tested: 1536
+odd determinant low-rank compression tests: 108
+path Schur tests / beyond shortcut / feasible: 648 270 354
+ALL PASS
